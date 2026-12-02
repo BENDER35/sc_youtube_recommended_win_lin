@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+cefe0246d02585a5f7dc2fe29f2eeff79d1aa4db0f2cc95f9aa0622c21b2f0f5  sc_youtube_recommended_win_lin_v1.0.0.zip
+be7bc7973081868da9280d64150f1afee645f3200b7910ebf13ddce77f99723a  install_youtube_recommended.ps1
